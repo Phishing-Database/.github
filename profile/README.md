@@ -26,6 +26,9 @@ The project is led by its founders and supported by a dedicated group of **Commu
 
 The links below provide direct access to our most popular feeds. To avoid misunderstandings, data files are hosted on `phish.co.za`, while verifiable checksums are hosted [on GitHub](https://github.com/Phishing-Database/checksums).
 
+> [!NOTE]
+> Downloads are rate limited. If you build an app or service, please download the lists once and distribute them from your own server. See [Download Limits](https://github.com/Phishing-Database/Phishing.Database#download-limits).
+
 | File Name                   | Official Source                                                    | Checksums                                                                                                                                                                                                                                              |
 | --------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | ALL-phishing-domains.lst    | [Download](https://phish.co.za/latest/ALL-phishing-domains.lst)    | [md5](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/ALL-phishing-domains.lst.md5) \| [sha256](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/ALL-phishing-domains.lst.sha256)       |
@@ -53,8 +56,17 @@ To keep our infrastructure thriving and our feeds free for everyone, we rely on 
 
 ---
 
+## 📜 License & Data
+
+The project is published under the [MIT License](https://github.com/Phishing-Database/Phishing.Database#license) and provided "as is". We don't keep origin records for every entry, so we can't guarantee that none of them are subject to third-party terms.
+
+Want to contribute? Only submit data that you found yourself or have the right to share. See the [contribution rules](https://github.com/Phishing-Database/phishing#additions).
+
+---
+
 ## 🧭 Navigation
 
 - 🛡️ **[Participate](https://github.com/Phishing-Database/phishing)**: Help us keep everyone safe by directly contributing to the project's efforts.
 - 🐛 **[Report](https://github.com/Phishing-Database/Phishing.Database/issues/new/choose):** Submit false positives or new phishing attempts.
+- 🤝 **[Showcase](https://github.com/Phishing-Database/Phishing.Database/issues/new?template=03-new-adopter-showcase.yml):** Using our data? Tell us about your project.
 - 💬 **[Discuss](https://github.com/Phishing-Database/Phishing.Database/discussions):** Ask questions or seek help.
