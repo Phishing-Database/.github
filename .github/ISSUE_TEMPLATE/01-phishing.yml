@@ -77,6 +77,14 @@ body:
     validations:
       required: true
 
+  - type: checkboxes
+    id: data-rights
+    attributes:
+      label: Data rights
+      options:
+        - label: I found these entries myself, or I have the right to share them under the MIT License.
+          required: true
+
   - type: textarea
     id: screenshot
     attributes:
